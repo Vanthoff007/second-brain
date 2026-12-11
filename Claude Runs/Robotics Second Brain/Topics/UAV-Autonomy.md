@@ -1,0 +1,8 @@
+# UAV autonomy
+Links: [Home](../Home.md) · [Visual SLAM](Visual-SLAM.md) · [Sensor fusion](Sensor-Fusion.md) · [Edge AI](Edge-AI.md) · [Compute platforms](../Hardware/Compute-Platforms.md) · [Papers](../Research/Papers.md)
+
+## Updates — 2026-12-07
+- **GNSS-denied localisation from orthophotos without a surface model (OrthoSLAM, TUM, 2612.04261):** OrthoBA, a sliding-window BA, jointly estimates georeferenced camera poses and landmark heights from orthophoto matches, so a DSM is not needed. Over flat ground tilt is weakly constrained; IMU and relative altitude (barometer) constrain orientation and vertical drift — removing either cue sharply cut pose recall [source fact]. Near-metre horizontal accuracy and the highest joint pose recall among DSM-free baselines over 10 synthetic and 26 real flights, given an approximate initial pose [measured, authors]. Code: https://github.com/tum-vision/OrthoSLAM
+- **Sub-60 g autonomous navigation (PalmEV, 2612.05193):** Crazyflie 2.1 Brushless (39 g) + 18 g event camera and MCU-NPU payload; depth-from-events drives a ±30°/s bang-bang yaw command at ~10 Hz over UART while the stock flight controller stabilises at 500 Hz. 100% success over 45–135° corridor turns, checkerboard walls only [measured]. Details in [Edge AI](Edge-AI.md).
+- **Lightweight LIO for aerial platforms (DALIO, 2611.40511):** evaluated on multiple UAVs and a handheld RK3588 rig; up to 68% less runtime than FAST-LIO2 [measured]. See [Sensor fusion](Sensor-Fusion.md).
+- **Analysis:** the common thread is splitting the problem so the expensive part is small (heights instead of DSMs, relative depth instead of maps, fewer points per scan). See [Weekly 2026-12-07](../Weekly/2026-12-07.md).

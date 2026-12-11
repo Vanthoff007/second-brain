@@ -41,3 +41,10 @@ See [Weekly 2026-11-16](../Weekly/2026-11-16.md).
 - **ros2serial** (alpha) — rosserial-style ROS 2 over USB serial for small Arduinos: https://discourse.openrobotics.org/t/ros2serial-rosserial-style-communication-for-microcontrollers-on-ros-2-first-public-alpha/59990
 - **PlotJuggler 4.2** — browser build, Lua/Python scripting, /rosout log widget: https://discourse.openrobotics.org/t/plotjuggler-4-2-this-is-the-release-i-dreamed-to-share-with-you-folks/60263
 See [Daily 2026-12-11](../Daily/2026-12-11.md).
+
+## Updates — 2026-12-07
+- **CIO-LIO** — ROS 2 LiDAR-inertial odometry with per-scan pose covariance, fork of RKO-LIO on a Bonxai voxel map; 13 ms CPU per scan, Apache-2.0, Humble/Jazzy/Lyrical/Rolling (README and author post, released 2026-12-01): https://github.com/Cionix90/cio_lio — see [Sensor fusion](../Topics/Sensor-Fusion.md).
+- **OrthoSLAM** — code for orthophoto-only aerial localisation and sparse mapping (URL as printed in the paper; repository not visited): https://github.com/tum-vision/OrthoSLAM — see [Papers](Papers.md).
+- **gyroflow/rollingshutter** — tools for measuring rolling-shutter frame readout time, used by FAST-LIVO-RS for calibration (URL as cited in the paper; not a new release): https://github.com/gyroflow/rollingshutter
+- Stated as "upon acceptance", nothing to link yet: FAST-LIVO-RS dataset, PalmEV software and board mount.
+See [Weekly 2026-12-07](../Weekly/2026-12-07.md).

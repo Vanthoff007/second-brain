@@ -19,3 +19,11 @@ Published specs (vendor claims, not measured):
 - **NXP drone reference designs (2026-11-09):** NavQ95 companion computer (i.MX 95), Tropic VMU/FMU (i.MX RT1064), 100BASE-T1 sensor node (MCX N947), AM32-compliant ESC (MCX A13); open-source SDK with PX4, Zephyr and ROS 2. No TOPS or power figures in the release. https://media.nxp.com/news-releases/news-release-details/nxp-unveils-unified-robotics-platform-speed-trusted-physical-ai/
 - **IDS GMSL2 Discovery Kit (2026-11-10):** Jetson Orin NX embedded PC with GMSL2 camera modules (onsemi AR0233, Full HD at 30 fps, HDR), V4L2 interface. https://en.ids-imaging.com/press-releases-article/items/gmsl2-discovery-kit.html
 - **Qualcomm RB5:** no new in-window information found. See [Weekly 2026-11-16](../Weekly/2026-11-16.md).
+
+## Updates — 2026-12-07
+- **Lantronix Spotter (Qualcomm Dragonwing QCS6490, blog 2026-12-03):** optional STM32H7 MCU for time-critical control, dual MIPI CSI + analog video, "up to 12.5 TOPS" at "under 7 W typical", 42 × 120 mm [source fact, vendor]. [analysis] QCS6490 is the SoC of Qualcomm's RB3 Gen 2 kit. https://www.lantronix.com/blog/no-time-to-phone-home-ai-that-moves-at-mission-speed/
+- **SECO SOM-SMARC-Dragonwing-IQ8 (IQ-8275, article 2026-12-04):** engineering samples, "40 TOPS" peak, GbE/2.5GbE, PCIe Gen4, CAN, camera interfaces [source fact]. https://www.open-electronics.org/seco-first-in-the-world-with-a-smarc-module-on-qualcomm-dragonwing-iq8/
+- **NVIDIA IGX Thor:** TÜV Rheinland IEC 61508 certificate for the SoC announced at GTC Washington 2026-12-01; SIL 3-capable safety island [source fact, secondary report]. https://www.nvidianewswire.com/news/nvidia-gr00t-2-igx-thor-safety-gtc-washington
+- **Rockchip RK3588:** used as the low-cost ARM target in DALIO (2611.40511); see [Edge AI](../Topics/Edge-AI.md).
+- **STM32N6 (OpenMV Cam N6):** 0.6 TOPS NPU used in PalmEV; see [Edge AI](../Topics/Edge-AI.md).
+- **Qualcomm RB5:** no new in-window information found. See [Weekly 2026-12-07](../Weekly/2026-12-07.md).

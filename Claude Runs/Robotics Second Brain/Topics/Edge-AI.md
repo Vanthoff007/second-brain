@@ -16,3 +16,9 @@
 - **LiDAR segmentation on Jetson AGX Orin (HiPFuse, 2611.14025, [measured]):** 14.2 FPS on SemanticKITTI and 22.4 FPS on MCD, FP32, batch 1, MAXN, timed from scan-file input to labels on the CPU. No TensorRT or quantised result is reported.
 - **Core pinning for control loops (NVIDIA Holoscan 5 tutorial, [measured] by NVIDIA):** pinning a 400 Hz control partition to one CPU core cut p99.99 latency by about 5× (C++) and 9.6× (Python). https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5/
 - **Analysis:** these are three different budgets (CPU SLAM, GPU perception, hard-latency control) that compete on one board; none of the sources measures them together. See [Weekly 2026-11-16](../Weekly/2026-11-16.md).
+
+## Updates — 2026-12-07
+- **Microcontroller NPU perception (PalmEV, 2612.05193, [measured]):** OpenMV Cam N6 (STM32N6, 0.6 TOPS Neural-ART NPU, 1792 KiB activation memory). To fit: asymmetric U-Net with skip connections removed at the two highest-resolution decoder stages, pixel-shuffle instead of transposed convolution (less memory, no speed gain), QAT then ONNX QDQ PTQ, event preprocessing in MicroPython Viper (<1 Hz → >20 Hz). 51 ms inference for 320×320 depth; pipeline +39 mW average over a 548 mW baseline, with 1.34 W peaks at each inference call.
+- **LIO on a ~$100 RK3588 board (DALIO, 2611.40511, [measured]):** point processing (batch selection, kNN, plane fitting) is where ARM boards lose most against x86; adaptive point budgets narrow that gap.
+- **VLA on Jetson Orin Nano Super 8 GB (Multiverse Ash, vendor, [measured]):** 1.5 B-parameter compressed π0.5 runs at 221–230 ms per decision in ~2.9 GB without quantisation; the 3.62 B original did not fit. https://multiversecomputing.com/resources/ash-first-optimized-model-physical-ai-robotics
+- See [Weekly 2026-12-07](../Weekly/2026-12-07.md), [Compute platforms](../Hardware/Compute-Platforms.md).

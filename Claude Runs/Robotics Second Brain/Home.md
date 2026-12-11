@@ -6,6 +6,7 @@
 - [Visual odometry](Topics/Visual-Odometry.md)
 - [Edge AI](Topics/Edge-AI.md)
 - [Sensor fusion](Topics/Sensor-Fusion.md)
+- [UAV autonomy](Topics/UAV-Autonomy.md)
 
 ## Hardware catalogue
 - [Compute platforms](Hardware/Compute-Platforms.md)
@@ -19,6 +20,7 @@
 _Added as notes are created._
 
 ## Recent weekly notes (latest 4)
+- [2026-12-07](Weekly/2026-12-07.md)
 - [2026-11-16](Weekly/2026-11-16.md)
 - [2026-11-09](Weekly/2026-11-09.md)
 - [2026-10-26](Weekly/2026-10-26.md)
