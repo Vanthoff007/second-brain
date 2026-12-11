@@ -44,3 +44,10 @@ Full context: [Weekly 2026-11-09](../Weekly/2026-11-09.md).
 - **GEMOR-GS** (2026-11-10) — abstract only. [Sensor fusion](../Topics/Sensor-Fusion.md). https://www.alphaxiv.org/abs/2611.13528
 - **RAPA: Ray-Aware Physics Augmentation for Robust Camera-LiDAR Calibration** (Yonsei, 2026-11-09) — abstract only. [Sensor fusion](../Topics/Sensor-Fusion.md). https://www.alphaxiv.org/abs/2611.12129
 Full context: [Weekly 2026-11-16](../Weekly/2026-11-16.md).
+
+## Updates — 2026-12-11
+- **MERLoc: Robust Robot Localization in Dynamic Scenes via 3D Gaussian Splatting** — newsletter description only; paper URL not resolved (tracked redirect). [Visual SLAM](../Topics/Visual-SLAM.md). https://sendy.weeklyrobotics.com/l/JsxQiwtKuVtCMKmzTYDz4w/nJmsXhfEQCdrdj892892pCaxqA/trz5qv0gyVQ4763UbcgJQpCw
+- **Fast-RUA: Post-Training a Real-Time Robot-Use Agent** — abstract teaser only (alphaXiv digest). https://www.alphaxiv.org/abs/2612.06021
+- **RoboBuilder** — benchmark where coding agents co-design robot hardware and program; none of 15 initial sim-passing designs crossed the real course under public part data [measured, as quoted in Weekly Robotics #388]. Paper URL not resolved (tracked redirect).
+- **Runtime Safety and Emergency Stops on a Full-Size Humanoid** (CU Boulder) — argues for graduated force authority because a power-cut e-stop can make a humanoid fall (Weekly Robotics #387). URL not resolved.
+See [Daily 2026-12-11](../Daily/2026-12-11.md).

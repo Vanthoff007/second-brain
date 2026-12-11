@@ -32,3 +32,12 @@ See [Weekly 2026-11-16](../Weekly/2026-11-16.md).
 
 ## Updates — 2026-11-17
 - **Vision AI Drone** — YOLOv8 fire, smoke and tiny-object detection for aerial video; "Three ready-to-run modules, trained weights included" (Medium teaser, Spilabkorea; article not read, repo URL not resolved): https://medium.com/@spilabkorea/vision-ai-drone-open-source-yolov8-fire-smoke-and-tiny-object-detection-for-aerial-video-08ecbe342ac3 — see [Daily 2026-11-17](../Daily/2026-11-17.md).
+
+## Updates — 2026-12-11
+- **USB-LiDAR-VL53L9** — open-source USB-C board with ST VL53L9CX multizone ToF and an onboard IMU (Weekly Robotics #388; repo URL not resolved, tracked redirect): https://sendy.weeklyrobotics.com/l/JsxQiwtKuVtCMKmzTYDz4w/IgMuy7r1szHGsAat3xtJqQ/ZCMTnFXd8j5m9Crr763E763892892w — see [Sensors](../Hardware/Sensors.md).
+- **MOLA cloud** — hosted run of the open-source MOLA LiDAR odometry/SLAM framework on uploaded ROS 2 bags: https://app.mola-slam.org — announcement: https://discourse.openrobotics.org/t/mola-cloud-free-online-lidar-slam-from-ros-bags-plus-camera-and-lidar-camera-calibration/60188
+- **MOCAP4ROS2 2.0.0** — one ROS 2 interface for OptiTrack (NatNet), Vicon (DataStream SDK 1.13, latency-compensated stamps), Qualisys and Gazebo; released for Humble, Jazzy, Kilted and Lyrical [source fact]. Useful for VIO ground truth: https://discourse.openrobotics.org/t/mocap4ros2-2-0-0-released-one-interface-for-optitrack-vicon-qualisys-and-gazebo-new-tools-and-website/59801
+- **ros2ebpf** — per-process ROS 2 topic/service rates and drop indicators via eBPF uprobes on the rmw interface, no rebuild: https://discourse.openrobotics.org/t/ros2ebpf-topic-service-rates-and-drop-indicators-for-every-ros-2-process-on-a-host-via-ebpf-no-rebuild-or-restart/59744
+- **ros2serial** (alpha) — rosserial-style ROS 2 over USB serial for small Arduinos: https://discourse.openrobotics.org/t/ros2serial-rosserial-style-communication-for-microcontrollers-on-ros-2-first-public-alpha/59990
+- **PlotJuggler 4.2** — browser build, Lua/Python scripting, /rosout log widget: https://discourse.openrobotics.org/t/plotjuggler-4-2-this-is-the-release-i-dreamed-to-share-with-you-folks/60263
+See [Daily 2026-12-11](../Daily/2026-12-11.md).
